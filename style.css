@@ -1,0 +1,27 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: monospace;
+    padding: 20px;
+    margin: 20px;
+}
+.txtlist i {
+    color: gray;
+}
+
+.txtlist a {
+    text-decoration: none;
+}
+
+.txtlist a:hover {
+    text-decoration: underline;
+}
+
+.txtlist u {
+    color: white;
+    text-decoration: none;
+}
+
+.txtlist ul {
+    padding-inline-start: 20px;
+}
